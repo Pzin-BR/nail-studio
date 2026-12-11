@@ -1,0 +1,2 @@
+{ "name": "Nail Studio", "short_name": "Nail Studio", "description": "Agenda, clientes e financeiro para nail designers", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#FAF6F2", "theme_color": "#A25C73", "lang": "pt-BR",
+  "icons": [ { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" } ] }
